@@ -26,25 +26,25 @@ git push -u origin main
 
 ## Starting Your First Design
 
-### Step 1: Gather Measurements
-1. Open [references/camera-specs.md](references/camera-specs.md)
-2. Fill in camera dimensions and mounting requirements
-3. Take photos and save to `references/` directory
-4. Measure mounting surface and note constraints
+### Step 1: Gather Requirements
+1. Document physical measurements of parts to be designed
+2. Take reference photos and save to `references/[project-name]/` directory
+3. Note material requirements, environmental factors, and constraints
+4. Create a reference document like `references/[project-name]/specs.md`
 
 ### Step 2: Create Project Structure
 ```bash
-# Create new project folder
-mkdir -p projects/wall-mount/v1
-mkdir -p stl/wall-mount/v1
-cp docs/PROJECT_TEMPLATE.md projects/wall-mount/README.md
+# Create new project folder (replace 'my-project' with your project name)
+mkdir -p projects/my-project/v1
+mkdir -p stl/my-project/v1
+cp docs/PROJECT_TEMPLATE.md projects/my-project/README.md
 ```
 
 ### Step 3: Design in Fusion 360
 1. Open Fusion 360
 2. Create new design
-3. Model your mount based on measurements
-4. Save to `projects/wall-mount/v1/wall-mount-v1-2026-02-13.f3d`
+3. Model your part based on measurements
+4. Save to `projects/my-project/v1/my-project-v1-2026-02-13.f3d`
 
 **Design Tips:**
 - Use parameters for adjustable dimensions
@@ -54,12 +54,12 @@ cp docs/PROJECT_TEMPLATE.md projects/wall-mount/README.md
 
 ### Step 4: Export STL
 1. In Fusion 360: Right-click body > Save as STL
-2. Save to `stl/wall-mount/v1/wall-mount-v1-2026-02-13.stl`
+2. Save to `stl/my-project/v1/my-project-v1-2026-02-13.stl`
 3. Verify scale is correct (1:1)
 
 ### Step 5: Slice for Printing
 1. Open Cura or PrusaSlicer
-2. Import STL from `stl/wall-mount/v1/`
+2. Import STL from `stl/my-project/v1/`
 3. Load Ender 3 V2 profile (see [printer-profiles/ender3v2.md](printer-profiles/ender3v2.md))
 4. Adjust settings:
    - Material: PLA/PETG
@@ -76,7 +76,7 @@ cp docs/PROJECT_TEMPLATE.md projects/wall-mount/README.md
 5. Monitor first layer
 
 ### Step 7: Document Results
-1. Open `projects/wall-mount/README.md`
+1. Open `projects/my-project/README.md`
 2. Fill in Version History section:
    - Print settings used
    - Print time and filament used
@@ -86,21 +86,20 @@ cp docs/PROJECT_TEMPLATE.md projects/wall-mount/README.md
 
 ### Step 8: Commit to Git
 ```bash
-git add projects/wall-mount/
-git add stl/wall-mount/
-git commit -m "[DESIGN] Initial wall mount design v1
+git add projects/my-project/
+git add stl/my-project/
+git commit -m "[DESIGN] Initial my-project design v1
 
-Created basic wall mount structure.
-- 4x camera mounting points
-- 2x wall mounting holes
-- Cable routing channel
+Created basic structure.
+- List key features
+- Note important details
 
 Status: Printed successfully in PLA
-Print time: 4.5 hours
-Next: Add cable cover for v2"
+Print time: X hours
+Next: Future improvements"
 
 # Tag if this is a working version
-git tag v1.0-wall-mount
+git tag v1.0-my-project
 ```
 
 ## Iterating on a Design
@@ -108,12 +107,12 @@ git tag v1.0-wall-mount
 ### Creating v2 from v1
 ```bash
 # Create v2 structure
-mkdir -p projects/wall-mount/v2
-mkdir -p stl/wall-mount/v2
+mkdir -p projects/my-project/v2
+mkdir -p stl/my-project/v2
 
 # Optional: Copy v1 file as starting point
-cp projects/wall-mount/v1/wall-mount-v1.f3d \\
-   projects/wall-mount/v2/wall-mount-v2-2026-02-20.f3d
+cp projects/my-project/v1/my-project-v1.f3d \
+   projects/my-project/v2/my-project-v2-2026-02-20.f3d
 ```
 
 1. Open v2 file in Fusion 360

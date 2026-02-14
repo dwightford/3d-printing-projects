@@ -8,7 +8,7 @@ and this project adheres to version numbers: v[major].[minor]-[project-name]
 ## [Unreleased]
 
 ### In Progress
-- Initial camera mount design
+- Add your active projects here
 
 ---
 
@@ -37,19 +37,19 @@ and this project adheres to version numbers: v[major].[minor]-[project-name]
 
 ## Example Entry
 
-## [v1.0-wall-mount] - 2026-02-13
+## [v1.0-example-project] - 2026-02-13
 
 ### Added
-- Initial wall mount design with 4 camera mounting points
-- Cable routing channel on back side
-- 2x wall anchor mounting holes
+- Initial design with key features
+- List important components
+- Note structural elements
 
 ### Tested
-- Printed in PLA, 0.2mm layers, 20% infill
-- Print time: 4.5 hours
-- Successful camera mount, perfect screw fit
-- Supports camera weight without flexing
+- Printed in [Material], [layer height], [infill]%
+- Print time: X hours
+- Test results and observations
+- Functional testing notes
 
 ### Notes
-- Consider adding snap-on cable cover for v2
-- Explore tool-free installation options
+- Ideas for next version
+- Improvements to consider

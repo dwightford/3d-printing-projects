@@ -158,58 +158,58 @@ cp docs/PROJECT_TEMPLATE.md projects/wall-mount/README.md
 # Work in Fusion 360, save to projects/wall-mount/v1/
 
 # Commit milestone
-git add projects/wall-mount/
-git commit -m "[DESIGN] Initial wall mount design
+git add projects/my-project/
+git commit -m "[DESIGN] Initial design for my project
 
-Created base structure with camera mounting points.
-- 4x M3 screw holes for camera
-- 2x wall anchor points
-- Cable routing channel
+Created base structure with key features.
+- List main features
+- Note important design decisions
+- Document any constraints
 
 Version: v1
 Status: Not tested"
 
 # Export STL
-mkdir -p stl/wall-mount/v1/
+mkdir -p stl/my-project/v1/
 # Save STL from Fusion 360
 
-git add stl/wall-mount/v1/
-git commit -m "[EXPORT] Added STL for wall mount v1"
+git add stl/my-project/v1/
+git commit -m "[EXPORT] Added STL for my-project v1"
 ```
 
 ### After Test Print
 
 ```bash
 # Document results
-# Update projects/wall-mount/README.md with print results
+# Update projects/my-project/README.md with print results
 
-git add projects/wall-mount/README.md
+git add projects/my-project/README.md
 git commit -m "[DOCS] Added v1 test print results
 
-Successfully printed in PLA.
-- Print time: 4.5 hours
-- No issues with structure
-- Screw holes perfect fit
+Successfully printed in [Material].
+- Print time: X hours
+- Notes on what worked well
+- Any issues encountered
 
-Next: Add cable cover for v2"
+Next: Improvements for v2"
 ```
 
 ### Creating New Version
 
 ```bash
 # For major changes, create v2 folder
-mkdir -p projects/wall-mount/v2
+mkdir -p projects/my-project/v2
 
 # Work on improvements in Fusion 360
-# Save as wall-mount-v2-2026-02-20.f3d
+# Save as my-project-v2-2026-02-20.f3d
 
-git add projects/wall-mount/v2/
-git commit -m "[DESIGN] Version 2 with cable cover
+git add projects/my-project/v2/
+git commit -m "[DESIGN] Version 2 with improvements
 
 Improvements:
-- Added snap-on cable cover
-- Reinforced mounting points
-- Increased wall thickness to 3mm
+- List what changed
+- Explain why changes were made
+- Note any new features
 
 Version: v2
 Status: Not tested"
@@ -220,10 +220,10 @@ Status: Not tested"
 ```bash
 # After successful test
 git checkout main
-git merge dev/wall-mount
+git merge dev/my-project
 
 # Tag the release
-git tag -a v1.0-wall-mount -m "First production-ready wall mount"
+git tag -a v1.0-my-project -m "First production-ready version"
 git push origin main --tags
 ```
 
@@ -236,10 +236,10 @@ git push origin main --tags
 
 ### Git Diff (for documentation)
 ```bash
-git diff v1.0-wall-mount v2.0-wall-mount -- projects/wall-mount/README.md
+git diff v1.0-my-project v2.0-my-project -- projects/my-project/README.md
 ```
 
-## Backup Strategy
+### Backup Strategy
 
 ### Cloud Backup
 - Fusion 360 auto-saves to Autodesk cloud
@@ -249,7 +249,7 @@ git diff v1.0-wall-mount v2.0-wall-mount -- projects/wall-mount/README.md
 ### Local Backup
 ```bash
 # Periodic archive of entire repository
-tar -czf camera-mount-backup-2026-02-13.tar.gz .
+tar -czf 3d-printing-backup-2026-02-13.tar.gz .
 ```
 
 ### External Drive
@@ -275,13 +275,13 @@ git checkout HEAD -- path/to/file.f3d
 
 ### Go back to previous version
 ```bash
-git log -- projects/wall-mount/v1/wall-mount-v1.f3d
-git checkout <commit-hash> -- projects/wall-mount/v1/wall-mount-v1.f3d
+git log -- projects/my-project/v1/my-project-v1.f3d
+git checkout <commit-hash> -- projects/my-project/v1/my-project-v1.f3d
 ```
 
 ### Revert entire project to previous state
 ```bash
-git checkout v1.0-wall-mount
+git checkout v1.0-my-project
 # Create new branch from this point if needed
 git checkout -b dev/revert-to-v1
 ```

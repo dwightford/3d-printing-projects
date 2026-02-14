@@ -18,35 +18,35 @@ Your repository is fully set up with:
 ### 1. Install Git LFS (Optional but Recommended)
 ```bash
 brew install git-lfs
-cd /Users/dwightford/Dev/github.com/dwightford/REOLINK-4K-PoE-Security-Camera-mount
+cd /Users/dwightford/Dev/github.com/dwightford/3d-printing-projects
 git lfs install
 ```
 
 Git LFS helps manage large files (.stl, .f3d, etc.) efficiently.
 
-### 2. Measure Your Camera
-Open [references/camera-specs.md](references/camera-specs.md) and fill in:
-- Camera dimensions
-- Mounting hole patterns
-- Cable requirements
-- Installation location details
+### 2. Gather Project Requirements
+For each project, gather measurements, photos, and requirements:
+- Physical dimensions of parts to be designed
+- Mounting requirements
+- Material constraints
+- Environmental considerations
 
-Take photos and save them to the `references/` folder.
+Save reference materials to `references/[project-name]/` folder.
 
 ### 3. Start Your First Design
 
 **Quick Command:**
 ```bash
-cd /Users/dwightford/Dev/github.com/dwightford/REOLINK-4K-PoE-Security-Camera-mount
-mkdir -p projects/wall-mount/v1 stl/wall-mount/v1
-cp docs/PROJECT_TEMPLATE.md projects/wall-mount/README.md
+cd /Users/dwightford/Dev/github.com/dwightford/3d-printing-projects
+mkdir -p projects/my-project/v1 stl/my-project/v1
+cp docs/PROJECT_TEMPLATE.md projects/my-project/README.md
 ```
 
 Then:
 1. Open Fusion 360
 2. Create your design
-3. Save to `projects/wall-mount/v1/wall-mount-v1-2026-02-13.f3d`
-4. Export STL to `stl/wall-mount/v1/`
+3. Save to `projects/my-project/v1/my-project-v1-2026-02-13.f3d`
+4. Export STL to `stl/my-project/v1/`
 
 ### 4. Follow the Workflow
 See [QUICKSTART.md](QUICKSTART.md) for the complete step-by-step process.
@@ -135,6 +135,7 @@ graph LR
 - **Test Print**: Always test new designs before marking as production-ready
 - **Document Everything**: Future you will thank present you
 - **Iterate**: v1 rarely works perfectly, embrace the process
+- **One Repo, Many Projects**: Keep all your designs organized in one place
 
 ## 🎨 Design Philosophy
 
@@ -155,9 +156,19 @@ This repo follows these principles:
 
 ## 🚀 Ready to Start?
 
-1. Measure your camera → [references/camera-specs.md](references/camera-specs.md)
+1. Gather requirements for your project
 2. Follow the quick start → [QUICKSTART.md](QUICKSTART.md)
 3. Start designing! 🎨
+
+**Example Projects You Could Build:**
+- Camera mounts and brackets
+- Organizer trays and bins
+- Replacement parts
+- Custom enclosures
+- Phone/tablet stands
+- Cable management solutions
+- Tool holders
+- Whatever you can imagine!
 
 ---
 

@@ -6,8 +6,8 @@ Brief description of what this design is for.
 
 ## Specifications
 
-- **Camera Model**: REOLINK 4K PoE
-- **Mount Type**: Wall / Pole / Ceiling / Custom
+- **Purpose**: [What this design is for]
+- **Type**: [Wall mount / Bracket / Enclosure / Custom]
 - **Material Used**: PLA / PETG / TPU / ABS
 - **Design Started**: YYYY-MM-DD
 - **Status**: In Progress / Ready to Print / Tested / Production
