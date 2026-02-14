@@ -1,0 +1,77 @@
+# Fusion 360 Files
+*.f3d.lock
+*.f3d.lock#
+*~$*.f3d
+*.autosave
+*.bak
+*.old
+
+# Fusion 360 Local Project Files
+# Uncomment if you want to ignore local project database
+# *.f3d
+
+# Fusion 360 Recovery Files
+*.recover
+
+# Temporary Files
+*.tmp
+*.temp
+*~
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# Slicer Files (Optional - these are large)
+# Uncomment to ignore G-code files
+# *.gcode
+# *.gco
+
+# Slicer Project Files
+*.3mf.lock
+*.sl1
+
+# CAM/Manufacturing Intermediate Files
+*.nc.txt
+*.nc.bak
+setup-sheet-*.pdf
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Documentation Build Artifacts
+docs/_build/
+docs/.doctrees/
+
+# Python (if using automation scripts)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv
+
+# Large Binary Files (Consider Git LFS)
+# Uncomment if not using Git LFS
+# *.f3z
+# *.stl
+
+# Test Prints / Failed Attempts
+test-prints/
+failed/
+
+# Personal Notes
+NOTES_PRIVATE.md
+TODO_PRIVATE.md
